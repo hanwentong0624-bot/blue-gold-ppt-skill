@@ -1,0 +1,7 @@
+interface:
+  display_name: "自用蓝金科技风PPT"
+  short_description: "从零制作清爽、证据可读的浅色蓝金科技风答辩与项目PPT"
+  icon_large: "./assets/preview.png"
+  default_prompt: "用 $artifact-template-ppt 把我给的材料做成可编辑的浅色蓝金科技风PPT，并检查放映效果。"
+policy:
+  allow_implicit_invocation: true
